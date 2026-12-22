@@ -34,6 +34,30 @@
       box-shadow: 0 1rem 3rem rgb(31 41 55 / 6%);
     }
 
+    nav {
+      margin-bottom: 2rem;
+    }
+
+    .nav-link {
+      display: inline-block;
+      padding: 0.6rem 1rem;
+      border-radius: 0.5rem;
+      background: #52796f;
+      color: #fff;
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .nav-link:hover {
+      background: #3f6259;
+    }
+
+    .nav-link:focus-visible {
+      outline: 3px solid #9cb9af;
+      outline-offset: 3px;
+    }
+
     .eyebrow {
       margin: 0 0 0.75rem;
       color: #52796f;
@@ -83,6 +107,9 @@
 </head>
 <body>
   <main>
+    <nav aria-label="Main navigation">
+      <a class="nav-link" href="about.html">About us</a>
+    </nav>
     <p class="eyebrow">Personal home page</p>
     <h1>Hi, I'm Aksaya.</h1>
     <p class="intro">I'm curious, enjoy exploring new ideas, and like building my skills one step at a time.</p>

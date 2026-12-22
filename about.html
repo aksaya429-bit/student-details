@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Learn more about Aksaya.">
+  <title>About | Aksaya</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: #1f2937;
+      background: #f7f8fa;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      padding: 2rem;
+    }
+
+    main {
+      width: min(100%, 38rem);
+      padding: clamp(2rem, 7vw, 3.5rem);
+      border: 1px solid #e5e7eb;
+      border-radius: 1rem;
+      background: #fff;
+      box-shadow: 0 1rem 3rem rgb(31 41 55 / 6%);
+    }
+
+    .eyebrow {
+      margin: 0 0 0.75rem;
+      color: #52796f;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0 0 0.75rem;
+      font-size: clamp(2.5rem, 8vw, 3.75rem);
+      line-height: 1.1;
+      letter-spacing: -0.04em;
+    }
+
+    p {
+      margin: 0;
+      color: #5b6472;
+      font-size: 1.05rem;
+      line-height: 1.7;
+    }
+
+    section {
+      margin-top: 1.75rem;
+    }
+
+    h2 {
+      margin: 0 0 0.5rem;
+      font-size: 1.05rem;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .skills li {
+      padding: 0.4rem 0.75rem;
+      border: 1px solid #e5ebe8;
+      border-radius: 999px;
+      background: #f5f8f6;
+      color: #38594f;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">About</p>
+    <h1>About Aksaya</h1>
+    <section aria-labelledby="about-me-heading">
+      <h2 id="about-me-heading">About me</h2>
+      <p>I'm a curious learner who enjoys exploring new ideas and building useful skills one step at a time.</p>
+    </section>
+
+    <section aria-labelledby="education-heading">
+      <h2 id="education-heading">Education</h2>
+      <p>I'm strengthening my foundation through ongoing study, hands-on practice, and learning from new challenges.</p>
+    </section>
+
+    <section aria-labelledby="skills-heading">
+      <h2 id="skills-heading">Skills</h2>
+      <ul class="skills">
+        <li>JavaScript</li>
+        <li>CSS</li>
+        <li>Linux</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="hobbies-heading">
+      <h2 id="hobbies-heading">Hobbies</h2>
+      <p>I enjoy exploring technology, learning new things, and experimenting with small personal projects.</p>
+    </section>
+
+    <section aria-labelledby="career-goal-heading">
+      <h2 id="career-goal-heading">Career goal</h2>
+      <p>My goal is to grow into a skilled software developer and create helpful, accessible applications.</p>
+    </section>
+  </main>
+</body>
+</html>

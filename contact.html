@@ -5,114 +5,50 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Contact information for Aksaya.">
   <title>Contact | Aksaya</title>
-  <style>
-    :root {
-      color-scheme: light;
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      color: #1f2937;
-      background: #f7f8fa;
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      min-height: 100vh;
-      margin: 0;
-      display: grid;
-      place-items: center;
-      padding: 2rem;
-    }
-
-    main {
-      width: min(100%, 38rem);
-      padding: clamp(2rem, 7vw, 3.5rem);
-      border: 1px solid #e5e7eb;
-      border-radius: 1rem;
-      background: #fff;
-      box-shadow: 0 1rem 3rem rgb(31 41 55 / 6%);
-    }
-
-    nav {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.6rem;
-      margin-bottom: 2rem;
-    }
-
-    .nav-link {
-      display: inline-block;
-      padding: 0.6rem 1rem;
-      border-radius: 0.5rem;
-      background: #52796f;
-      color: #fff;
-      font-size: 0.9rem;
-      font-weight: 600;
-      text-decoration: none;
-    }
-
-    .nav-link:hover {
-      background: #3f6259;
-    }
-
-    .nav-link:focus-visible {
-      outline: 3px solid #9cb9af;
-      outline-offset: 3px;
-    }
-
-    h1 {
-      margin: 0 0 1.5rem;
-      font-size: clamp(2.5rem, 8vw, 3.75rem);
-      line-height: 1.1;
-      letter-spacing: -0.04em;
-    }
-
-    dl {
-      display: grid;
-      grid-template-columns: minmax(7rem, auto) 1fr;
-      gap: 1rem;
-      margin: 0;
-    }
-
-    dt {
-      font-weight: 600;
-    }
-
-    dd {
-      margin: 0;
-      color: #5b6472;
-    }
-
-    @media (max-width: 28rem) {
-      dl {
-        grid-template-columns: 1fr;
-        gap: 0.35rem;
-      }
-
-      dd:not(:last-child) {
-        margin-bottom: 0.75rem;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-  <main>
-    <nav aria-label="Main navigation">
-      <a class="nav-link" href="index.html">Home</a>
-      <a class="nav-link" href="about.html">About</a>
-    </nav>
-    <h1>Contact</h1>
-    <dl>
-      <dt>LinkedIn</dt>
-      <dd>Placeholder</dd>
-      <dt>GitHub</dt>
-      <dd>Placeholder</dd>
-      <dt>Mobile number</dt>
-      <dd>Placeholder</dd>
-      <dt>Email ID</dt>
-      <dd>Placeholder</dd>
-    </dl>
-  </main>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Aksaya home">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span>Aksaya</span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="about.html">About</a>
+        <a class="nav-link" href="contact.html" aria-current="page">Contact</a>
+      </nav>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark theme">
+        Dark mode
+      </button>
+    </header>
+
+    <main class="content-card contact-card">
+      <header class="page-heading">
+        <p class="eyebrow">Get in touch</p>
+        <h1>Contact</h1>
+      </header>
+      <dl class="contact-list">
+        <div class="contact-item">
+          <dt>LinkedIn</dt>
+          <dd>Placeholder</dd>
+        </div>
+        <div class="contact-item">
+          <dt>GitHub</dt>
+          <dd>Placeholder</dd>
+        </div>
+        <div class="contact-item">
+          <dt>Mobile number</dt>
+          <dd>Placeholder</dd>
+        </div>
+        <div class="contact-item">
+          <dt>Email ID</dt>
+          <dd>Placeholder</dd>
+        </div>
+      </dl>
+    </main>
+  </div>
 </body>
 </html>

@@ -21,3 +21,44 @@ if (themeToggle) {
     applyTheme();
   });
 }
+
+const contactForm = document.querySelector("[data-contact-form]");
+
+if (contactForm) {
+  const status = contactForm.querySelector("[data-form-status]");
+  const submitButton = contactForm.querySelector('button[type="submit"]');
+
+  contactForm.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    status.textContent = "";
+    status.dataset.state = "";
+    submitButton.disabled = true;
+
+    const formData = new FormData(contactForm);
+    const payload = Object.fromEntries(formData.entries());
+
+    try {
+      const response = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload),
+      });
+      const result = await response.json();
+
+      if (!response.ok) {
+        throw new Error(result.error || "Unable to send your message.");
+      }
+
+      status.textContent = result.message;
+      status.dataset.state = "success";
+      contactForm.reset();
+    } catch (error) {
+      status.textContent = error instanceof Error
+        ? error.message
+        : "Unable to connect to the server. Please try again.";
+      status.dataset.state = "error";
+    } finally {
+      submitButton.disabled = false;
+    }
+  });
+}

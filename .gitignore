@@ -1,0 +1,4 @@
+backend/contact_messages.db
+.venv/
+__pycache__/
+/AWS/

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Manage contact messages.">
+  <title>Admin | Aksaya</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+  <script src="admin.js" defer></script>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Aksaya home">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span>Aksaya</span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="about.html">About</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+        <a class="nav-link" href="admin.html" aria-current="page">Admin</a>
+      </nav>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark theme">
+        Dark mode
+      </button>
+    </header>
+
+    <main class="content-card admin-card">
+      <header class="page-heading">
+        <p class="eyebrow">Private area</p>
+        <h1>Message admin</h1>
+        <p class="intro">Sign in to review and manage contact messages.</p>
+      </header>
+
+      <p class="form-status" data-admin-status role="status" aria-live="polite"></p>
+
+      <section class="admin-auth-panel" data-setup-panel hidden aria-labelledby="setup-heading">
+        <h2 id="setup-heading">Set up admin access</h2>
+        <p class="admin-note">Create a fresh password with at least 12 characters. Only its salted hash is stored.</p>
+        <form class="contact-form" data-setup-form>
+          <label for="setup-username">Username</label>
+          <input id="setup-username" name="username" type="text" value="Aksaya" autocomplete="username" readonly>
+
+          <label for="setup-password">Password</label>
+          <input id="setup-password" name="password" type="password" minlength="12" maxlength="1024" autocomplete="new-password" required>
+
+          <label for="setup-password-confirm">Confirm password</label>
+          <input id="setup-password-confirm" name="password-confirm" type="password" minlength="12" maxlength="1024" autocomplete="new-password" required>
+
+          <button class="contact-submit" type="submit">Set up admin</button>
+        </form>
+      </section>
+
+      <section class="admin-auth-panel" data-login-panel hidden aria-labelledby="login-heading">
+        <h2 id="login-heading">Sign in</h2>
+        <form class="contact-form" data-login-form>
+          <label for="login-username">Username</label>
+          <input id="login-username" name="username" type="text" value="Aksaya" autocomplete="username" required>
+
+          <label for="login-password">Password</label>
+          <input id="login-password" name="password" type="password" maxlength="1024" autocomplete="current-password" required>
+
+          <button class="contact-submit" type="submit">Sign in</button>
+        </form>
+      </section>
+
+      <section class="admin-dashboard" data-dashboard hidden aria-labelledby="messages-heading">
+        <div class="admin-dashboard-heading">
+          <h2 id="messages-heading">Contact messages</h2>
+          <button class="admin-secondary-button" type="button" data-logout>Sign out</button>
+        </div>
+        <div class="admin-layout">
+          <section aria-labelledby="message-list-heading">
+            <h3 id="message-list-heading" class="admin-section-heading">Message list</h3>
+            <ul class="admin-message-list" data-message-list></ul>
+          </section>
+
+          <section class="admin-message-details" data-message-details hidden aria-labelledby="details-heading">
+            <h3 id="details-heading">Message details</h3>
+            <dl class="admin-detail-list">
+              <div><dt>From</dt><dd data-detail-name></dd></div>
+              <div><dt>Email</dt><dd data-detail-email></dd></div>
+              <div><dt>Received</dt><dd data-detail-date></dd></div>
+            </dl>
+            <p class="admin-message-body" data-detail-message></p>
+            <button class="admin-danger-button" type="button" data-delete-selected>Delete message</button>
+          </section>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

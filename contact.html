@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Contact information for Aksaya.">
+  <meta name="description" content="Send a message to Aksaya.">
   <title>Contact | Aksaya</title>
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
@@ -29,25 +29,21 @@
       <header class="page-heading">
         <p class="eyebrow">Get in touch</p>
         <h1>Contact</h1>
+        <p class="intro">Have a question or want to connect? Send me a message.</p>
       </header>
-      <dl class="contact-list">
-        <div class="contact-item">
-          <dt>LinkedIn</dt>
-          <dd>Placeholder</dd>
-        </div>
-        <div class="contact-item">
-          <dt>GitHub</dt>
-          <dd>Placeholder</dd>
-        </div>
-        <div class="contact-item">
-          <dt>Mobile number</dt>
-          <dd>Placeholder</dd>
-        </div>
-        <div class="contact-item">
-          <dt>Email ID</dt>
-          <dd>Placeholder</dd>
-        </div>
-      </dl>
+      <form class="contact-form" data-contact-form>
+        <label for="contact-name">Name</label>
+        <input id="contact-name" name="name" type="text" maxlength="100" autocomplete="name" required>
+
+        <label for="contact-email">Email</label>
+        <input id="contact-email" name="email" type="email" maxlength="254" autocomplete="email" required>
+
+        <label for="contact-message">Message</label>
+        <textarea id="contact-message" name="message" rows="6" maxlength="5000" required></textarea>
+
+        <button class="contact-submit" type="submit">Send message</button>
+        <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+      </form>
     </main>
   </div>
 </body>

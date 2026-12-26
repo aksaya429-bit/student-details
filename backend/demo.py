@@ -22,6 +22,7 @@ STATIC_PATHS = {
     "/",
     "/index.html",
     "/about.html",
+    "/my-page.html",
     "/contact.html",
     "/admin.html",
     "/script.js",

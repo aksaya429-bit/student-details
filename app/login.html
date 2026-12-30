@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sign in to continue learning with Learnspace.">
+  <title>Sign in | Learnspace</title>
+  <link rel="stylesheet" href="auth.css">
+  <script src="auth.js" defer></script>
+</head>
+<body>
+  <main class="auth-layout">
+    <section class="story-panel" aria-labelledby="story-title">
+      <a class="brand" href="../index.html" aria-label="Learnspace home">
+        <span class="brand-mark" aria-hidden="true">L</span>
+        <span>learnspace</span>
+      </a>
+      <div class="story-content">
+        <p class="eyebrow">Welcome back</p>
+        <h1 id="story-title">Your learning journey is right where you left it.</h1>
+        <p class="story-copy">Come back to your courses, pick up a new idea, and keep your momentum going.</p>
+        <ul class="benefit-list">
+          <li>
+            <span class="benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5zM4 5.5v15M8 7h8M8 10.5h8"/></svg>
+            </span>
+            <span><strong>Your courses, in one place</strong><small>Jump back into lessons without missing a beat.</small></span>
+          </li>
+          <li>
+            <span class="benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 18V9m5 9V5m5 13v-6m5 6V8M2.5 21h19"/></svg>
+            </span>
+            <span><strong>Your progress, at a glance</strong><small>Celebrate how far you've already come.</small></span>
+          </li>
+          <li>
+            <span class="benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3v3m0 12v3M3 12h3m12 0h3m-2.64-6.36-2.12 2.12M8.76 15.24l-2.12 2.12m0-11.72 2.12 2.12m6.48 6.48 2.12 2.12"/><circle cx="12" cy="12" r="4"/></svg>
+            </span>
+            <span><strong>Small steps, big possibilities</strong><small>Make today the next step in your routine.</small></span>
+          </li>
+        </ul>
+      </div>
+      <p class="story-footer">A little progress, every day.</p>
+      <span class="decor decor-one" aria-hidden="true"></span>
+      <span class="decor decor-two" aria-hidden="true"></span>
+    </section>
+
+    <section class="form-panel" aria-labelledby="form-title">
+      <div class="form-wrap login-wrap">
+        <p class="mobile-brand">learnspace</p>
+        <p class="eyebrow">Your learning space</p>
+        <h2 id="form-title">Welcome back</h2>
+        <p class="form-intro">Sign in to continue where you left off.</p>
+        <p class="form-notice" data-registration-notice hidden>Your account is ready. Sign in to open your dashboard.</p>
+        <form class="auth-form" data-auth-form="login" novalidate>
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" maxlength="254" required>
+
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" maxlength="1024" required>
+
+          <button class="submit-button" type="submit">Sign in <span aria-hidden="true">→</span></button>
+          <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+        </form>
+        <p class="switch-link">New to Learnspace? <a href="register.html">Create an account</a></p>
+        <a class="back-link" href="../index.html">← Back to home</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

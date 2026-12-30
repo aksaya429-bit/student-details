@@ -136,7 +136,7 @@ document.querySelector("[data-setup-form]").addEventListener("submit", async (ev
   try {
     const result = await requestJson("/api/admin/setup", {
       method: "POST",
-      body: JSON.stringify({ username: "Aksaya", password }),
+      body: JSON.stringify({ username: "aksaya429@gmail.com", password }),
     });
     csrfToken = result.csrfToken;
     form.reset();

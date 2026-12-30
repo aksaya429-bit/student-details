@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Manage Learnspace accounts and login activity.">
+  <title>Admin dashboard | Learnspace</title>
+  <link rel="stylesheet" href="auth.css">
+  <link rel="stylesheet" href="admin.css">
+  <script src="admin.js" defer></script>
+</head>
+<body class="admin-body">
+  <main class="admin-loading" data-admin-loading role="status" aria-live="polite">
+    <span class="loading-mark" aria-hidden="true">L</span>
+    <p>Checking administrator access…</p>
+  </main>
+
+  <main class="admin-login" data-admin-login hidden>
+    <a class="dashboard-brand admin-login-brand" href="../index.html">
+      <span class="brand-mark" aria-hidden="true">L</span>
+      <span>learnspace</span>
+    </a>
+    <section class="admin-login-card" aria-labelledby="admin-login-title">
+      <p class="eyebrow">RESTRICTED AREA</p>
+      <h1 id="admin-login-title">Administrator sign in</h1>
+      <p class="admin-login-intro">Sign in with your administrator email and password to manage accounts.</p>
+      <form class="admin-login-form" data-admin-login-form>
+        <label for="admin-username">Admin email</label>
+        <input id="admin-username" name="username" type="email" value="aksaya429@gmail.com" autocomplete="username" required>
+        <label for="admin-password">Password</label>
+        <input id="admin-password" name="password" type="password" maxlength="1024" autocomplete="current-password" required>
+        <button class="admin-primary-button" type="submit">Sign in to admin</button>
+      </form>
+      <p class="admin-feedback" data-admin-feedback role="alert" aria-live="assertive"></p>
+      <a class="admin-back-link" href="../admin.html">Need to set up admin access?</a>
+    </section>
+  </main>
+
+  <main class="admin-setup-required" data-admin-setup-required hidden>
+    <section class="admin-login-card">
+      <p class="eyebrow">ADMIN SETUP NEEDED</p>
+      <h1>Set up administrator access</h1>
+      <p class="admin-login-intro">Create the admin password from the existing protected setup page before opening this dashboard.</p>
+      <a class="admin-primary-button admin-primary-link" href="../admin.html">Open admin setup</a>
+    </section>
+  </main>
+
+  <div class="admin-shell" data-admin-shell hidden>
+    <aside class="admin-sidebar" aria-label="Admin sidebar">
+      <a class="dashboard-brand" href="/app/admin" aria-label="Learnspace admin dashboard">
+        <span class="brand-mark" aria-hidden="true">L</span>
+        <span>learnspace</span>
+      </a>
+      <p class="admin-sidebar-label">ADMINISTRATION</p>
+      <nav class="admin-sidebar-nav" aria-label="Admin navigation">
+        <button class="admin-nav-link is-active" type="button" data-admin-view="users" aria-current="page">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0M16 5.5a3 3 0 0 1 0 5.8m2.5 2a4.5 4.5 0 0 1 2 3.8"/></svg>
+          Users
+        </button>
+        <button class="admin-nav-link" type="button" data-admin-view="activity">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/></svg>
+          Login activity
+        </button>
+      </nav>
+      <div class="admin-sidebar-bottom">
+        <a class="admin-return-link" href="dashboard.html">← Learner dashboard</a>
+        <button class="admin-logout-button" type="button" data-admin-logout>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 17l5-5-5-5m5 5H3m9-9h6a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-6"/></svg>
+          Sign out
+        </button>
+      </div>
+    </aside>
+
+    <div class="admin-main">
+      <header class="admin-header">
+        <div>
+          <p class="admin-breadcrumb">LEARNSPACE / ADMIN</p>
+          <h1>Admin dashboard</h1>
+        </div>
+        <div class="admin-header-account">
+          <span class="admin-avatar" aria-hidden="true">A</span>
+          <span><strong data-admin-username>Aksaya</strong><small>Administrator</small></span>
+          <button class="admin-icon-logout" type="button" data-admin-logout aria-label="Sign out" title="Sign out">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 17l5-5-5-5m5 5H3m9-9h6a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-6"/></svg>
+          </button>
+        </div>
+      </header>
+
+      <section class="admin-content">
+        <p class="admin-dashboard-status" data-dashboard-status role="status" aria-live="polite"></p>
+        <div class="admin-summary-grid">
+          <article class="admin-summary-card">
+            <span class="admin-summary-icon users-summary-icon" aria-hidden="true">♙</span>
+            <div><p>TOTAL ACCOUNTS</p><strong data-total-users>0</strong><small>Registered learners</small></div>
+          </article>
+          <article class="admin-summary-card">
+            <span class="admin-summary-icon active-summary-icon" aria-hidden="true">✓</span>
+            <div><p>ACTIVE ACCOUNTS</p><strong data-active-users>0</strong><small>Can sign in</small></div>
+          </article>
+          <article class="admin-summary-card">
+            <span class="admin-summary-icon banned-summary-icon" aria-hidden="true">!</span>
+            <div><p>BANNED ACCOUNTS</p><strong data-banned-users>0</strong><small>Sign-in disabled</small></div>
+          </article>
+          <article class="admin-summary-card">
+            <span class="admin-summary-icon activity-summary-icon" aria-hidden="true">↻</span>
+            <div><p>LOGIN EVENTS</p><strong data-total-activity>0</strong><small>Recent sign-in attempts</small></div>
+          </article>
+        </div>
+
+        <section class="admin-data-panel" data-view-panel="users" aria-labelledby="users-title">
+          <div class="admin-panel-heading">
+            <div><p class="eyebrow">ACCOUNT MANAGEMENT</p><h2 id="users-title">All users</h2><p>Review learner accounts, manage sign-in access, or remove an account.</p></div>
+            <button class="admin-refresh-button" type="button" data-refresh>Refresh</button>
+          </div>
+          <div class="admin-table-wrap">
+            <table class="admin-table">
+              <thead><tr><th scope="col">User</th><th scope="col">WhatsApp</th><th scope="col">Registered</th><th scope="col">Status</th><th scope="col"><span class="visually-hidden">Actions</span></th></tr></thead>
+              <tbody data-users-list><tr><td colspan="5" class="admin-table-empty">Loading users…</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="admin-data-panel" data-view-panel="activity" aria-labelledby="activity-title" hidden>
+          <div class="admin-panel-heading">
+            <div><p class="eyebrow">ACCOUNT SECURITY</p><h2 id="activity-title">Login activity</h2><p>Successful and unsuccessful sign-in attempts, newest first.</p></div>
+            <button class="admin-refresh-button" type="button" data-refresh>Refresh</button>
+          </div>
+          <div class="admin-table-wrap">
+            <table class="admin-table activity-table">
+              <thead><tr><th scope="col">Email</th><th scope="col">Result</th><th scope="col">Date and time</th></tr></thead>
+              <tbody data-activity-list><tr><td colspan="3" class="admin-table-empty">Loading login activity…</td></tr></tbody>
+            </table>
+          </div>
+          <p class="admin-table-note">Showing the latest 500 login attempts.</p>
+        </section>
+      </section>
+    </div>
+  </div>
+</body>
+</html>
